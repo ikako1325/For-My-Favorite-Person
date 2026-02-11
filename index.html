@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Favorite Person</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="start-screen" class="screen">
+            <h1>მზად ხარ ქვიზისთვის?💞</h1>
+            <button onclick="nextQuestion(1)">კი, მზად ვარ!</button>
+        </div>
+
+        <div id="q1" class="screen hidden">
+            <h1>ვინ არის ყველაზე ლამაზი გოგო მსოფლიოში?🌍✨</h1>
+            <div class="btn-group">
+                <button onclick="handleCorrect(1)">ლინა😇</button>
+                <button onclick="handleCorrect(1)">ისევ ლინა😝</button>
+            </div>
+        </div>
+
+        <div id="q2" class="screen hidden">
+            <h1>ვინ ანათებს ცაზე ყველაზე კაშკაშად?🌅</h1>
+            <div class="btn-group">
+                <button id="sun-btn" onmouseover="dodgeSun()">მზე🌞</button>
+                <button onclick="handleCorrect(2)">ლინა😁</button>
+            </div>
+        </div>
+
+        <div id="q3" class="screen hidden">
+            <h1>ვის უყვარხარ ყველაზე მეტად მსოფლიოში?😍</h1>
+            <div class="btn-group">
+                <button id="small-btn">ვიღაც სხვას😐</button>
+                <button id="huge-btn" onclick="handleCorrect(3)">იკაკოს😈</button>
+            </div>
+        </div>
+
+        <div id="q4" class="screen hidden">
+            <h1>იქნები ჩემი ვალენტინი?❤️</h1>
+            <div class="btn-group" style="position: relative; height: 100px;">
+                <button onclick="showFinal()">კი🎇💎</button>
+                <button id="no-btn">არა😢</button>
+            </div>
+        </div>
+
+        <div id="final-screen" class="screen hidden">
+            <div class="celebration-content">
+                <img src="myloveeee.jfif" alt="Us" id="our-photo">
+                <h2>ვალენტინობის დღეს გილოცავ ჩემო ძვირფასო!👑🤍</h2>
+                <p>ძალიან ძალიან მიყვარხარ💕</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #82007c; /* Deep Purple */
+    color: white;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.screen {
+    text-align: center;
+    transition: opacity 0.5s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 25px;
+    background-color: #ff69b4;
+    color: white;
+    cursor: pointer;
+    margin: 10px;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* Question 3 Sizes */
+#small-btn { font-size: 0.5rem; padding: 5px; }
+#huge-btn { font-size: 3rem; padding: 40px 80px; }
+
+/* Final Photo */
+#our-photo {
+    width: 300px;
+    border-radius: 15px;
+    border: 5px solid white;
+    box-shadow: 0 0 20px rgba(255,255,255,0.5);
+}
+
+/* Heart Animation */
+.heart {
+    position: absolute;
+    bottom: -50px;
+    color: #ff0000;
+    font-size: 2rem;
+    animation: floatUp 3s linear forwards;
+    z-index: 100;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+/* გადასვლის ეფექტი */
+.screen {
+    text-align: center;
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+    opacity: 1;
+    transform: scale(1);
+}
+
+.hidden {
+    display: none;
+    opacity: 0;
+    transform: scale(0.9); /* ოდნავ პატარავდება გაქრობისას */
+}
+
+/* როცა კითხვა შემოდის, ამ კლასს გამოვიყენებთ */
+.fade-in {
+    animation: fadeInEffect 0.6s forwards;
+}
+
+@keyframes fadeInEffect {
+    from {
+        opacity: 0;
+        transform: translateY(20px); /* ქვემოდან ამოდის */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
